@@ -5,6 +5,18 @@ je kan door middel van tab en enter de website gebruiken, het duurt alleen wel l
 
 # Lighthouse
 
+## Overall performance :
+
+![Screenshot 2024-04-19 110919](https://github.com/RobbyRisse/break-the-web/assets/73262434/d870e575-d35b-4988-8237-3d510fb0bff0)
+
+De performance score is erg laag, dit komt door een hoge Speedindex en Blocking time.
+
+## Diagnostics 📊
+
+
+
+## Accessibility 🧑🏽‍🦼: 
+
 <img width="501" alt="lgihthouse" src="https://github.com/RobbyRisse/break-the-web/assets/73262434/f8b6e93f-c2e3-4543-9674-d77a2f13d64d">
 <img width="501" alt="Screenshot lighthouse" src="https://github.com/RobbyRisse/break-the-web/assets/73262434/00eeac4f-aeef-403a-9758-47defb21a6df">
 
@@ -14,17 +26,19 @@ het grootste probleem dat buttons geen goeie naam hebben voor accesability
 dat kan een probleem vormen voor mensen met screenreaders. 
 
 
-# disable local fonts
+
+# disable local fonts 🔤
 
 veranderd niks.
 
-# ad-blockers
+# ad-blockers ⛔
 
-geen ads op chat.openai.com dus adblocker uit of aan veranderd niks
+geen ads op chat.openai.com dus adblocker uit of aan veranderd niks.
+ik heb U-block origin gebruikt.
 
 
-# Javascript disabled
-ChatGPT werkt niet meer, je kan geen prompts meer verzenden aan de AI. ChatGPT 
+# Javascript disabled 👨‍💻
+ChatGPT werkt niet meer, je kan geen prompts meer verzenden aan de AI. ChatGPT is erg script heavy. 
 
 
 
