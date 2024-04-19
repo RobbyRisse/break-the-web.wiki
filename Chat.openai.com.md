@@ -4,7 +4,9 @@
 
 ## Overall performance ✅ 
 
-![Screenshot 2024-04-19 110919](https://github.com/RobbyRisse/break-the-web/assets/73262434/d870e575-d35b-4988-8237-3d510fb0bff0)
+![Screenshot 2024-04-19 110919](https://github.com/RobbyRisse/break-the-web/assets/73262434/67f2f9dc-82c2-45a5-8ae9-7e287ad99f2d)
+
+
 
 De performance score is erg laag, dit komt door een hoge Speedindex en Blocking time.
 
