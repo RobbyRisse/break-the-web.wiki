@@ -2,7 +2,7 @@
 
 # Lighthouse
 
-## Overall performance :
+## Overall performance ✅ 
 
 ![Screenshot 2024-04-19 110919](https://github.com/RobbyRisse/break-the-web/assets/73262434/d870e575-d35b-4988-8237-3d510fb0bff0)
 
@@ -13,7 +13,7 @@ De performance score is erg laag, dit komt door een hoge Speedindex en Blocking 
 
 
 
-## Accessibility 🧑🏽‍🦼: 
+## Accessibility 🧑🏽‍🦼
 
 <img width="501" alt="lgihthouse" src="https://github.com/RobbyRisse/break-the-web/assets/73262434/f8b6e93f-c2e3-4543-9674-d77a2f13d64d">
 <img width="501" alt="Screenshot lighthouse" src="https://github.com/RobbyRisse/break-the-web/assets/73262434/00eeac4f-aeef-403a-9758-47defb21a6df">
